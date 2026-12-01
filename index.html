@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali Monoar - Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.9-dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body class="bg-dark text-white">
+    <div class="container">
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <div class="container-fluid px-0">
+          <a class="navbar-brand ms-lg-5" href="#home">
+            <img
+              src="./icons/am-logo (1).png"
+              alt="Logo"
+              width="125"
+              height="125"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul
+              class="navbar-nav ms-auto align-items-lg-center gap-3 gap-lg-4 me-lg-5"
+            >
+              <li class="nav-item">
+                <a class="nav-link text-white fs-4 fw-bold" href="#home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white fs-4 fw-bold" href="#portfolio"
+                  >Portfolio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white fs-4 fw-bold" href="#skills"
+                  >Skills</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white fs-4 fw-bold" href="#about"
+                  >About</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="btn btn-info text-white d-inline-flex align-items-center gap-2 px-3 py-2"
+                  href="./images/ali.jpg"
+                  download
+                >
+                  <span>Resume</span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="#000000"
+                    viewBox="0 0 512 512"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V274.7l-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7V32zM64 352c-35.3 0-64 28.7-64 64v32c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V416c0-35.3-28.7-64-64-64H346.5l-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352H64zm368 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero / About Me Section -->
+      <section id="home" class="py-4">
+        <div id="about" class="row align-items-center gy-4">
+          <div class="col-lg-9">
+            <h1 class="display-3 fw-bold text-info mb-2">
+              HI !<br />
+              I'M Ali Monoar
+            </h1>
+            <h5 class="fs-4 fw-medium text-white mb-4">
+              Web Developer || React Developer || Programmer
+            </h5>
+            <p class="fs-5 mt-5 mb-4 col-lg-9 px-0">
+              I am an enthusiastic JavaScript developer with knowing some
+              framework for the frontend and the backend. I know Basic PHP and
+              MySQL but basically a MERN developer.
+            </p>
+            <div class="d-flex flex-wrap align-items-center gap-4 pt-3">
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-info text-decoration-none"
+                aria-label="GitHub"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="31"
+                  height="31"
+                  fill="currentColor"
+                  viewBox="0 0 496 512"
+                >
+                  <path
+                    d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-info text-decoration-none"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  fill="currentColor"
+                  viewBox="0 0 448 512"
+                >
+                  <path
+                    d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://youtube.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-info text-decoration-none"
+                aria-label="YouTube"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="34"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 576 512"
+                >
+                  <path
+                    d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="btn btn-info text-white d-inline-flex align-items-center gap-2 px-3 py-2"
+                href="./images/ali.jpg"
+                download
+              >
+                <span>Resume</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="#000000"
+                  viewBox="0 0 512 512"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V274.7l-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7V32zM64 352c-35.3 0-64 28.7-64 64v32c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V416c0-35.3-28.7-64-64-64H346.5l-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352H64zm368 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="col-8 col-sm-6 col-md-4 col-lg-3 mx-auto">
+            <div class="border border-secondary">
+              <img
+                src="./images/ali.jpg"
+                alt="ali Monoar"
+                class="img-fluid w-100 d-block"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="portfolio" class="py-5">
+        <h2 class="display-5 fw-bold text-center text-white mb-5">Portfolio</h2>
+
+        <!-- Project 1 -->
+        <div class="col-lg-10 mx-auto border border-secondary p-2 mb-5">
+          <div class="row g-3 align-items-start">
+            <div class="col-md-6">
+              <div
+                id="carouselProject1"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="./projects-img/travel-guru-map.png"
+                      class="d-block w-100"
+                      alt="Travel Guru Map"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="./projects-img/Travel-Search.png"
+                      class="d-block w-100"
+                      alt="Travel Search"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselProject1"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselProject1"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <h4 class="fs-3 fw-bold text-info mb-0">Online University</h4>
+                <a
+                  href="#"
+                  class="text-info text-decoration-none"
+                  aria-label="Live Preview"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="22"
+                    fill="currentColor"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M352 256c0 22.2-1.2 43.6-3.3 64H163.3c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64H348.7c2.2 20.4 3.3 41.8 3.3 64zm28.8-64H503.9c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64H380.8c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32H376.7c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0H167.7c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0H18.6C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192H131.2c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64H8.1C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6H344.3c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352H135.3zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6H493.4z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="#"
+                  class="text-info text-decoration-none"
+                  aria-label="CodePen"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="24"
+                    fill="currentColor"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M502.285 159.704l-234-156c-7.987-4.915-16.511-4.96-24.571 0l-234 156C3.714 163.703 0 170.847 0 177.989v155.999c0 7.143 3.714 14.286 9.715 18.286l234 156.022c7.987 4.915 16.511 4.96 24.571 0l234-156.022c6-3.999 9.715-11.143 9.715-18.286V177.989c-.001-7.142-3.715-14.286-9.716-18.285zM278 63.131l172.286 114.858-76.857 51.429L278 165.703V63.131zm-44 0v102.572l-95.429 63.715-76.857-51.429L234 63.131zM44 219.132l55.143 36.857L44 292.846v-73.714zm190 229.715L61.714 333.989l76.857-51.429L234 346.275v102.572zm22-140.858l-77.715-52 77.715-52 77.715 52-77.715 52zm22 140.858V346.275l95.429-63.715 76.857 51.429L278 448.847zm190-156.001l-55.143-36.857L468 219.132v73.714z"
+                    />
+                  </svg>
+                </a>
+              </div>
+              <p class="fs-5 mb-3">
+                This is Travel service Agency website.user can login via
+                Facebook sign-in,Google Sign-in and also Can Create an New
+                Account for use the services.user can Choice the service as
+                he/she want.
+              </p>
+              <ul class="fs-5 ps-3 mb-3">
+                <li>User can Choice the perfect vehicle as he/she Want</li>
+                <li>user also can see his/her Current location</li>
+                <li>Firebase Authentication Used in this Website.</li>
+                <li>
+                  Uer Can Login via (Google,Facebook,Github)also can Create
+                  Account.
+                </li>
+              </ul>
+              <div class="d-flex flex-wrap gap-3 pt-1">
+                <button type="button" class="btn btn-secondary fw-medium">
+                  React
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  Firebase
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  HTML
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  CSS
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  NODE
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-10 mx-auto border border-secondary p-2">
+          <div class="row g-3 align-items-start">
+            <div class="col-md-6">
+              <div
+                id="carouselProject2"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="./projects-img/travel-guru-map.png"
+                      class="d-block w-100"
+                      alt="Travel Guru Map"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="./projects-img/Travel-Search.png"
+                      class="d-block w-100"
+                      alt="Travel Search"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselProject2"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselProject2"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <h4 class="fs-3 fw-bold text-info mb-0">Online University</h4>
+                <a
+                  href="#"
+                  class="text-info text-decoration-none"
+                  aria-label="Live Preview"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="22"
+                    fill="currentColor"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M352 256c0 22.2-1.2 43.6-3.3 64H163.3c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64H348.7c2.2 20.4 3.3 41.8 3.3 64zm28.8-64H503.9c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64H380.8c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32H376.7c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0H167.7c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0H18.6C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192H131.2c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64H8.1C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6H344.3c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352H135.3zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6H493.4z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="#"
+                  class="text-info text-decoration-none"
+                  aria-label="CodePen"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="24"
+                    fill="currentColor"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M502.285 159.704l-234-156c-7.987-4.915-16.511-4.96-24.571 0l-234 156C3.714 163.703 0 170.847 0 177.989v155.999c0 7.143 3.714 14.286 9.715 18.286l234 156.022c7.987 4.915 16.511 4.96 24.571 0l234-156.022c6-3.999 9.715-11.143 9.715-18.286V177.989c-.001-7.142-3.715-14.286-9.716-18.285zM278 63.131l172.286 114.858-76.857 51.429L278 165.703V63.131zm-44 0v102.572l-95.429 63.715-76.857-51.429L234 63.131zM44 219.132l55.143 36.857L44 292.846v-73.714zm190 229.715L61.714 333.989l76.857-51.429L234 346.275v102.572zm22-140.858l-77.715-52 77.715-52 77.715 52-77.715 52zm22 140.858V346.275l95.429-63.715 76.857 51.429L278 448.847zm190-156.001l-55.143-36.857L468 219.132v73.714z"
+                    />
+                  </svg>
+                </a>
+              </div>
+              <p class="fs-5 mb-3">
+                This is Travel service Agency website.user can login via
+                Facebook sign-in,Google Sign-in and also Can Create an New
+                Account for use the services.user can Choice the service as
+                he/she want.
+              </p>
+              <ul class="fs-5 ps-3 mb-3">
+                <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+                <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+                <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+                <li>Lorem ipsum dolor sit amet, consectetur adipisicing.</li>
+              </ul>
+              <div class="d-flex flex-wrap gap-3 pt-1">
+                <button type="button" class="btn btn-secondary fw-medium">
+                  React
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  Firebase
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  HTML
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  CSS
+                </button>
+                <button type="button" class="btn btn-secondary fw-medium">
+                  NODE
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Education Section -->
+      <section id="skills" class="col-lg-10 mx-auto py-5">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6">
+            <div class="mb-4">
+              <h3 class="fs-2 fw-medium mb-3">Expertise:</h3>
+              <div class="d-flex flex-wrap gap-3 ps-3">
+                <span class="btn btn-secondary fw-medium">React.js</span>
+                <span class="btn btn-secondary fw-medium">Javascript</span>
+                <span class="btn btn-secondary fw-medium">node.js</span>
+                <span class="btn btn-secondary fw-medium">Firebase</span>
+                <span class="btn btn-secondary fw-medium">Express.js</span>
+                <span class="btn btn-secondary fw-medium">HTML</span>
+                <span class="btn btn-secondary fw-medium">Bootstrap</span>
+                <span class="btn btn-secondary fw-medium">MongoDB</span>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <h3 class="fs-2 fw-medium mb-3">Comfortable:</h3>
+              <div class="d-flex flex-wrap gap-3 ps-3">
+                <span class="btn btn-secondary fw-medium">SQL</span>
+                <span class="btn btn-secondary fw-medium">Redux</span>
+                <span class="btn btn-secondary fw-medium">Socket.io</span>
+                <span class="btn btn-secondary fw-medium">AWS</span>
+                <span class="btn btn-secondary fw-medium">Docker</span>
+                <span class="btn btn-secondary fw-medium">TypeScript</span>
+                <span class="btn btn-secondary fw-medium">Next.js</span>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <h3 class="fs-2 fw-medium mb-3">Familiar:</h3>
+              <div class="d-flex flex-wrap gap-3 ps-3">
+                <span class="btn btn-secondary fw-medium">C++</span>
+                <span class="btn btn-secondary fw-medium">python</span>
+                <span class="btn btn-secondary fw-medium">Spring Boot</span>
+                <span class="btn btn-secondary fw-medium">Networking</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="fs-2 fw-medium mb-3">Tools:</h3>
+              <div class="d-flex flex-wrap gap-3 ps-3">
+                <span class="btn btn-secondary fw-medium">VS CODE</span>
+                <span class="btn btn-secondary fw-medium">JIRA</span>
+                <span class="btn btn-secondary fw-medium">Trello</span>
+                <span class="btn btn-secondary fw-medium">Git</span>
+                <span class="btn btn-secondary fw-medium">Git</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 text-center">
+            <h2 class="display-5 fw-bold text-info mb-3">My Education</h2>
+            <h5 class="fs-4 fw-medium mb-2">
+              B.Sc in Computer Science and Engineering,<br />
+              Bangladesh University ( Adabor,Dhaka,Bangladesh )
+            </h5>
+            <p class="fs-6 mb-0">2018-2022</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-5">
+        <h2 class="display-5 fw-medium text-center text-white mb-5">
+          Contact with Me
+        </h2>
+        <form
+          class="col-md-8 col-lg-6 mx-auto border border-secondary shadow p-4 p-md-5 d-flex flex-column align-items-center gap-3"
+        >
+          <div class="col-10 col-sm-7">
+            <input
+              type="text"
+              class="form-control bg-transparent text-white border-secondary border-2 rounded-0 py-3 text-center"
+              placeholder="please type your name"
+              required
+            />
+          </div>
+          <div class="col-10 col-sm-7">
+            <input
+              type="email"
+              class="form-control bg-transparent text-white border-secondary border-2 rounded-0 py-3 text-center"
+              placeholder="please type your Email"
+              required
+            />
+          </div>
+          <div class="col-11 col-sm-8">
+            <textarea
+              class="form-control bg-transparent text-white border-secondary border-2 rounded-0 py-3 text-center"
+              rows="3"
+              placeholder="Type here message"
+              required
+            ></textarea>
+          </div>
+          <div class="col-11 col-sm-8 d-grid">
+            <button
+              type="submit"
+              class="btn btn-secondary text-info fw-bold rounded-0 py-3"
+            >
+              Send
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- Divider & Footer -->
+    <hr class="border-white opacity-100 my-3" />
+    <footer class="text-center py-5">
+      <p class="mb-2">Copyright &copy; 2026 | Ali Monoar</p>
+      <p class="fs-5 mb-4">Adabor,Dhaka,Bangladesh</p>
+      <div class="d-flex justify-content-center align-items-center gap-5">
+        <a
+          href="https://github.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-info text-decoration-none"
+          aria-label="GitHub"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="31"
+            height="31"
+            fill="currentColor"
+            viewBox="0 0 496 512"
+          >
+            <path
+              d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-info text-decoration-none"
+          aria-label="LinkedIn"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            fill="currentColor"
+            viewBox="0 0 448 512"
+          >
+            <path
+              d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://youtube.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-info text-decoration-none"
+          aria-label="YouTube"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="34"
+            height="24"
+            fill="currentColor"
+            viewBox="0 0 576 512"
+          >
+            <path
+              d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"
+            />
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+    <script src="./bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
